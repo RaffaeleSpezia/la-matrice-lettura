@@ -1,6 +1,54 @@
 {
   "editions": [
     {
+      "cid": "bafybeifjh2is5vzxmuxb7imxp3uq4ihcdnckxxcrnjczol5u4ymscaebja",
+      "consensus_timestamp": "1796128195.816651892",
+      "date": "2026-12-01",
+      "epub": "la-matrice-1.1.8.epub",
+      "epub_sha256": "d336eee77635a81731c21f2bf0ea100c62b14e169b293ccd7e728c992a2c9c65",
+      "hedera_sequence": 26,
+      "id": "it-1.1.8",
+      "ipns": "k51qzi5uqu5dkwvlqxci4zysjunyy625ka2sj98ton11p0nwswaw43e8x5e4ww",
+      "label": "Edizione Uno",
+      "language": "it",
+      "latest": true,
+      "note": "Nuova prefazione «Il primo segno», dopo «Il Nuovo Libro» e prima del capitolo zero.",
+      "pages": "https://raffaelespezia.github.io/la-matrice-lettura/",
+      "version": "1.1.8"
+    },
+    {
+      "cid": "bafybeibpiehbugrpyaad7dloxt5irquh5n6jrldrylfq75fjab7kz3knia",
+      "consensus_timestamp": "1796128204.976974104",
+      "date": "2026-12-01",
+      "epub": "la-matrice-english-1.1.8.epub",
+      "epub_sha256": "84727a16aba7b537a3f355e4ce9efef424403097273cac2c2a3c28731a2c42e0",
+      "hedera_sequence": 27,
+      "id": "en-1.1.8",
+      "ipns": "k51qzi5uqu5djwm48kh1f5an2vnreqb4w2it0tr3o3749rrluy4n0twpnxpt6t",
+      "label": "Edition One",
+      "language": "en",
+      "latest": true,
+      "note": "New preface, The First Mark, after The New Book and before Chapter Zero.",
+      "pages": "https://raffaelespezia.github.io/la-matrice-lettura/en/",
+      "version": "1.1.8"
+    },
+    {
+      "cid": "bafybeicgba3eehmeul5fblwbn3s6zvhocsa7fwxca7oa7szd7gvhxh7kc4",
+      "consensus_timestamp": "1796128213.562622012",
+      "date": "2026-12-01",
+      "epub": "la-matriz-espanol-1.1.8.epub",
+      "epub_sha256": "f55c923809c17a8306ec10640a3e9c178297d961fac015e95211f67b2dd779a9",
+      "hedera_sequence": 28,
+      "id": "es-1.1.8",
+      "ipns": "k51qzi5uqu5dkmpm88ak6sm6ipeh3gkqje8r4njo95jqan0mmxb8e0mueghqpg",
+      "label": "Edición Uno",
+      "language": "es",
+      "latest": true,
+      "note": "Nuevo prefacio, El primer signo, después de El nuevo libro y antes del capítulo cero.",
+      "pages": "https://raffaelespezia.github.io/la-matrice-lettura/es/",
+      "version": "1.1.8"
+    },
+    {
       "cid": "bafybeif5wfjzscd24wtrfge3u77maareqdysc74v25ewngncggn2vcqjmq",
       "consensus_timestamp": "1795695291.226165104",
       "date": "2026-11-26",
@@ -11,9 +59,9 @@
       "ipns": "k51qzi5uqu5dkwvlqxci4zysjunyy625ka2sj98ton11p0nwswaw43e8x5e4ww",
       "label": "Edizione Uno",
       "language": "it",
-      "latest": true,
+      "latest": false,
       "note": "Due nuovi compendi e rimozione dei riferimenti editoriali interni.",
-      "pages": "https://raffaelespezia.github.io/la-matrice-lettura/",
+      "pages": "https://raffaelespezia.github.io/la-matrice-lettura/versioni/1.1.7/",
       "version": "1.1.7"
     },
     {
@@ -27,9 +75,9 @@
       "ipns": "k51qzi5uqu5djwm48kh1f5an2vnreqb4w2it0tr3o3749rrluy4n0twpnxpt6t",
       "label": "Edition One",
       "language": "en",
-      "latest": true,
+      "latest": false,
       "note": "Two new compendia and removal of internal editorial references.",
-      "pages": "https://raffaelespezia.github.io/la-matrice-lettura/en/",
+      "pages": "https://raffaelespezia.github.io/la-matrice-lettura/en/versioni/1.1.7/",
       "version": "1.1.7"
     },
     {
@@ -43,9 +91,9 @@
       "ipns": "k51qzi5uqu5dkmpm88ak6sm6ipeh3gkqje8r4njo95jqan0mmxb8e0mueghqpg",
       "label": "Edición Uno",
       "language": "es",
-      "latest": true,
+      "latest": false,
       "note": "Dos nuevos compendios y eliminación de referencias editoriales internas.",
-      "pages": "https://raffaelespezia.github.io/la-matrice-lettura/es/",
+      "pages": "https://raffaelespezia.github.io/la-matrice-lettura/es/versioni/1.1.7/",
       "version": "1.1.7"
     },
     {
@@ -298,14 +346,5 @@
       "version": "1.1"
     }
   ],
-  "preview": {
-    "package_digest": "490eff16b4090cbd873af5c07722415520e828f15fe79c8ddb7cd0e059a624fa",
-    "pages": {
-      "en": "https://raffaelespezia.github.io/la-matrice-lettura/en/",
-      "es": "https://raffaelespezia.github.io/la-matrice-lettura/es/",
-      "it": "https://raffaelespezia.github.io/la-matrice-lettura/"
-    },
-    "version": "1.1.8"
-  },
-  "updated": "2026-11-26"
+  "updated": "2026-12-01"
 }

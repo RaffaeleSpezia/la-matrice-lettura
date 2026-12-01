@@ -1,0 +1,11 @@
+{
+  "cid": "bafybeicgba3eehmeul5fblwbn3s6zvhocsa7fwxca7oa7szd7gvhxh7kc4",
+  "consensus_timestamp": "1796128213.562622012",
+  "epub": "la-matriz-espanol-1.1.8.epub",
+  "epub_sha256": "f55c923809c17a8306ec10640a3e9c178297d961fac015e95211f67b2dd779a9",
+  "lingua": "es",
+  "mirror": "https://mainnet-public.mirrornode.hedera.com/api/v1/topics/0.0.10926025/messages/28",
+  "sequence_number": 28,
+  "topic_id": "0.0.10926025",
+  "versione": "1.1.8"
+}

@@ -1,0 +1,17 @@
+{
+  "attestato_il": "2026-12-01T12:30:04+00:00",
+  "capitoli": 23,
+  "cid": "bafybeibpiehbugrpyaad7dloxt5irquh5n6jrldrylfq75fjab7kz3knia",
+  "content_digest": "b3b54f6f6968c42f94adf7e887f9184b9c403d5692060bed891d979467e4b4cc",
+  "data": "2026-12-01",
+  "epub_sha256": "84727a16aba7b537a3f355e4ce9efef424403097273cac2c2a3c28731a2c42e0",
+  "lingua": "en",
+  "manifest_digest": "9e13b7f9ba0ba55d7e80c7eab935c90291a02b9503dae71b0b889551c6b7666a",
+  "opera": "La Matrice",
+  "qr_sha256": "981d6f8177a67844d6b1040d800cd3270388416e6b40012441b261190d7a8064",
+  "release_digest": "e63f83daa855524c13e109724077b156386bda1559181db7d9c502974ff8b9cf",
+  "schema": "matrice-publisher/notarizzazione/1",
+  "site_digest": "4c4ef5fa94a2e3a1e8d10b7e99e579dec4b2372513d68979f73b71146fa214a8",
+  "tipo": "release",
+  "versione": "1.1.8"
+}

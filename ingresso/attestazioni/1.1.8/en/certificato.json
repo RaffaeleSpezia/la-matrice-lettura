@@ -1,0 +1,11 @@
+{
+  "cid": "bafybeibpiehbugrpyaad7dloxt5irquh5n6jrldrylfq75fjab7kz3knia",
+  "consensus_timestamp": "1796128204.976974104",
+  "epub": "la-matrice-english-1.1.8.epub",
+  "epub_sha256": "84727a16aba7b537a3f355e4ce9efef424403097273cac2c2a3c28731a2c42e0",
+  "lingua": "en",
+  "mirror": "https://mainnet-public.mirrornode.hedera.com/api/v1/topics/0.0.10926025/messages/27",
+  "sequence_number": 27,
+  "topic_id": "0.0.10926025",
+  "versione": "1.1.8"
+}

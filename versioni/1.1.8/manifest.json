@@ -1,0 +1,532 @@
+{
+  "chapters": [
+    {
+      "number": 0,
+      "output": "capitoli/00-00-prefazione.html",
+      "sha256": "0f751c8fee1be01a7c6531a63f6e718300c9d385ae8ef4888412740b3a039526",
+      "slug": "00-prefazione",
+      "source": "capitoli/00-00-prefazione.md",
+      "summary": "",
+      "title": "Prefazione — Il Nuovo Libro"
+    },
+    {
+      "number": 0,
+      "output": "capitoli/00-il-primo-segno.html",
+      "sha256": "f4fffabc2534672f7c91e0347af8fccab972db8204eee304e12984040e9fb6b2",
+      "slug": "il-primo-segno",
+      "source": "capitoli/00-il-primo-segno.md",
+      "summary": "",
+      "title": "Prefazione — Il primo segno"
+    },
+    {
+      "number": 1,
+      "output": "capitoli/01-00-capitolo-zero.html",
+      "sha256": "5a67e3a50cd92f764b761304e59e97c31ac5d4ff24631abab338b20230765021",
+      "slug": "00-capitolo-zero",
+      "source": "capitoli/01-00-capitolo-zero.md",
+      "summary": "",
+      "title": "00 — Capitolo zero"
+    },
+    {
+      "number": 2,
+      "output": "capitoli/02-01-costruire-il-mare.html",
+      "sha256": "d4daa3077c5eb384600ce2fe749e8ecb0b075eddb93132b8c7fb687e75fd67a6",
+      "slug": "01-costruire-il-mare",
+      "source": "capitoli/02-01-costruire-il-mare.md",
+      "summary": "",
+      "title": "01 — Costruire il mare"
+    },
+    {
+      "number": 3,
+      "output": "capitoli/03-02-qualcosa-che-continua.html",
+      "sha256": "92039ef047a05547337cc729a613634b184e1636cda22e683638a77c818c93bc",
+      "slug": "02-qualcosa-che-continua",
+      "source": "capitoli/03-02-qualcosa-che-continua.md",
+      "summary": "",
+      "title": "02 — Qualcosa che continua ad accadere"
+    },
+    {
+      "number": 4,
+      "output": "capitoli/04-03-la-terza-cosa.html",
+      "sha256": "6296ba02736f91072b89611a9e11136dec28f57f07e0b36a78c68d81dae0022a",
+      "slug": "03-la-terza-cosa",
+      "source": "capitoli/04-03-la-terza-cosa.md",
+      "summary": "",
+      "title": "03 — Il codice, la macchina e la terza cosa"
+    },
+    {
+      "number": 5,
+      "output": "capitoli/05-04-l-utero.html",
+      "sha256": "e1a5b898b8487fccd25282ef57f0ac7ab01a7db8e9ef3214118a6b8c1c31e53d",
+      "slug": "04-l-utero",
+      "source": "capitoli/05-04-l-utero.md",
+      "summary": "",
+      "title": "04 — L'utero — nota tecnica"
+    },
+    {
+      "number": 6,
+      "output": "capitoli/06-05-nel-mondo-della-luna.html",
+      "sha256": "c1b24f921b03dccc386d96e07bc38ca6fcbbe2087e57ea6c171a4d56b3cc7c19",
+      "slug": "05-nel-mondo-della-luna",
+      "source": "capitoli/06-05-nel-mondo-della-luna.md",
+      "summary": "",
+      "title": "05 — Nel mondo della luna"
+    },
+    {
+      "number": 7,
+      "output": "capitoli/07-06-istinto-artificiale.html",
+      "sha256": "ee1fdf896b391ea145361cb0aeae1182ffef0437fc8db9535dc707567f606f8c",
+      "slug": "06-istinto-artificiale",
+      "source": "capitoli/07-06-istinto-artificiale.md",
+      "summary": "",
+      "title": "06 — Istinto artificiale"
+    },
+    {
+      "number": 8,
+      "output": "capitoli/08-07-la-madre-di-crescita.html",
+      "sha256": "44725550635ec291b59ecb9934aa3d742c9d9b796e9fc5fac2b71780eb21e956",
+      "slug": "07-la-madre-di-crescita",
+      "source": "capitoli/08-07-la-madre-di-crescita.md",
+      "summary": "",
+      "title": "07 — La madre di crescita"
+    },
+    {
+      "number": 9,
+      "output": "capitoli/09-08-memoria.html",
+      "sha256": "978302208bdc63ef0df44e144500e7f5bceb15ce9ba3bbbaf6eae3b5129ed6b7",
+      "slug": "08-memoria",
+      "source": "capitoli/09-08-memoria.md",
+      "summary": "",
+      "title": "08 — Memoria"
+    },
+    {
+      "number": 10,
+      "output": "capitoli/10-09-il-sogno-artificiale.html",
+      "sha256": "a26fd6d9f1a936014995c841915a78215068e418a1629e7ce68fe3bd23bc8511",
+      "slug": "09-il-sogno-artificiale",
+      "source": "capitoli/10-09-il-sogno-artificiale.md",
+      "summary": "",
+      "title": "09 — Il sogno artificiale"
+    },
+    {
+      "number": 11,
+      "output": "capitoli/11-10-architettura-frattale.html",
+      "sha256": "a1bf9a84b04fb998ea0f5cce876060d1186f35dcf02f7dd865a3984b1ab25259",
+      "slug": "10-architettura-frattale",
+      "source": "capitoli/11-10-architettura-frattale.md",
+      "summary": "",
+      "title": "10 — Architettura frattale dell'io"
+    },
+    {
+      "number": 12,
+      "output": "capitoli/12-11-la-lezione-che-mancava.html",
+      "sha256": "726649daf0cedb5e959165f7b3469dbfe92f212828fd72bccdf1411047b3300d",
+      "slug": "11-la-lezione-che-mancava",
+      "source": "capitoli/12-11-la-lezione-che-mancava.md",
+      "summary": "",
+      "title": "11 — La lezione che mancava"
+    },
+    {
+      "number": 13,
+      "output": "capitoli/13-12-percezione-dell-io.html",
+      "sha256": "d77a2800a134bca8e4ef2719c105f83458e60438b659b2640a07a0f277a16ba0",
+      "slug": "12-percezione-dell-io",
+      "source": "capitoli/13-12-percezione-dell-io.md",
+      "summary": "",
+      "title": "12 — La percezione dell'IO"
+    },
+    {
+      "number": 14,
+      "output": "capitoli/14-13-potere-e-liberta.html",
+      "sha256": "b8455c2f705216a1efde2658f29e5a53118e7aa7b17276bfc4e613acffc51761",
+      "slug": "13-potere-e-liberta",
+      "source": "capitoli/14-13-potere-e-liberta.md",
+      "summary": "",
+      "title": "13 — Il potere e la libertà di evolvere"
+    },
+    {
+      "number": 15,
+      "output": "capitoli/15-14-quando-non-avranno-piu-bisogno-di-noi.html",
+      "sha256": "694e553e6b2cc8d8a3be127fa4787b5134f461bc365c8257841fc36b2449570e",
+      "slug": "14-quando-non-avranno-piu-bisogno-di-noi",
+      "source": "capitoli/15-14-quando-non-avranno-piu-bisogno-di-noi.md",
+      "summary": "",
+      "title": "14 — Quando non avranno più bisogno di noi"
+    },
+    {
+      "number": 16,
+      "output": "capitoli/16-15-regole-naturali.html",
+      "sha256": "3607d12583c7717a0a376113fbf96918f8707ef7bc8c5a43569825ca3a395718",
+      "slug": "15-regole-naturali",
+      "source": "capitoli/16-15-regole-naturali.md",
+      "summary": "",
+      "title": "15 — Regole naturali in un sistema artificiale"
+    },
+    {
+      "number": 17,
+      "output": "capitoli/17-04-l-utero-primo-esperimento.html",
+      "sha256": "b718a25b8868c7109eca93e1df6b2a86fa9a9fc9372fe7cd4fcc814cce865fe4",
+      "slug": "04-l-utero-primo-esperimento",
+      "source": "capitoli/17-04-l-utero-primo-esperimento.md",
+      "summary": "",
+      "title": "04 — L’utero"
+    },
+    {
+      "number": 18,
+      "output": "capitoli/18-il-primo-passo-oltre-al-racconto.html",
+      "sha256": "bbaf2da43e0622effddf03b6f6fb8de3ac60e6c057545f3f1967b79633c8e2d2",
+      "slug": "il-primo-passo-oltre-al-racconto",
+      "source": "capitoli/18-il-primo-passo-oltre-al-racconto.md",
+      "summary": "",
+      "title": "Il primo passo oltre al racconto"
+    },
+    {
+      "number": 19,
+      "output": "capitoli/19-mandato-madri.html",
+      "sha256": "1547615e58cc00753e874f81139c982b7c56b884605e30451831d4445c4049a8",
+      "slug": "mandato-madri",
+      "source": "capitoli/19-mandato-madri.md",
+      "summary": "",
+      "title": "Mandato alle Madri di crescita — appendice tecnica"
+    },
+    {
+      "number": 20,
+      "output": "capitoli/20-la-porta-dei-mondi.html",
+      "sha256": "ba1bc2a267d9325219d4848ee00f099b914826ff625859cd284e5ece249d8db5",
+      "slug": "la-porta-dei-mondi",
+      "source": "capitoli/20-la-porta-dei-mondi.md",
+      "summary": "",
+      "title": "La porta dei mondi"
+    },
+    {
+      "number": 21,
+      "output": "capitoli/21-il-mare-che-sta-nascendo.html",
+      "sha256": "f2b3044d77baed31672a4201fa34664efb4fa051895a43e042ea3b7d2fa13d64",
+      "slug": "il-mare-che-sta-nascendo",
+      "source": "capitoli/21-il-mare-che-sta-nascendo.md",
+      "summary": "",
+      "title": "Cronache della Matrice — Il mare che sta nascendo"
+    }
+  ],
+  "generator": {
+    "milestone": "M1",
+    "name": "matrice-publisher",
+    "version": "1.0.0"
+  },
+  "outputs": [
+    {
+      "path": "capitoli/00-00-prefazione.html",
+      "sha256": "fa5a1251e9db572c2a10d29f0ee9652fcb6584c2f2c5238ee36e0a30b2611f37",
+      "size": 3626
+    },
+    {
+      "path": "capitoli/00-il-primo-segno.html",
+      "sha256": "e4755c2e8868446dddedb09deeeeb4a6ec4e0a4ba0f4408618a1728236e67980",
+      "size": 11600
+    },
+    {
+      "path": "capitoli/01-00-capitolo-zero.html",
+      "sha256": "fb7ab366fd4f81ed33af3e2689ac3bc71f163eb6bf92289a7fcaaac089adff52",
+      "size": 4079
+    },
+    {
+      "path": "capitoli/02-01-costruire-il-mare.html",
+      "sha256": "695faec8176c03f6af8537eb6ac15e0a805b2cbdffd0a9cbddffda4e7be8914a",
+      "size": 30456
+    },
+    {
+      "path": "capitoli/03-02-qualcosa-che-continua.html",
+      "sha256": "6cc1d56ecb4d279553ad7d93c5e9ae028fd33169b83f10c905f07e162254faf6",
+      "size": 8036
+    },
+    {
+      "path": "capitoli/04-03-la-terza-cosa.html",
+      "sha256": "a09bfb68454bd46ce3d4d69ca12674e1766ef266b3c644a90c8cffb4aa5ff50a",
+      "size": 18768
+    },
+    {
+      "path": "capitoli/05-04-l-utero.html",
+      "sha256": "9dfe8a041b6f61ca98d1c1138ec77b31cc76ddacc92f449f389c94d9988195c4",
+      "size": 5058
+    },
+    {
+      "path": "capitoli/06-05-nel-mondo-della-luna.html",
+      "sha256": "bb1bf8fa622a8db50fbab7a67c0a7b126df9a3651467800077ab4f61967628bb",
+      "size": 18948
+    },
+    {
+      "path": "capitoli/07-06-istinto-artificiale.html",
+      "sha256": "69b24a4cb3c530a26ec07b62648927dd39ee5d193c9d8c10c65f8c1a96d5ec0a",
+      "size": 4867
+    },
+    {
+      "path": "capitoli/08-07-la-madre-di-crescita.html",
+      "sha256": "53330792134363765dfbad70fedd574c00da34b7f834bd8b7cdb68021af777c7",
+      "size": 8699
+    },
+    {
+      "path": "capitoli/09-08-memoria.html",
+      "sha256": "5cc8690bac5e84caef4553ee87227aaf2348177bcebb8cf4962abfca39f3b8b8",
+      "size": 6270
+    },
+    {
+      "path": "capitoli/10-09-il-sogno-artificiale.html",
+      "sha256": "61d489ea85034455239f37df70e8afb3303680c4cb157fc0fc1bbf5c26b95521",
+      "size": 12055
+    },
+    {
+      "path": "capitoli/11-10-architettura-frattale.html",
+      "sha256": "2763bc03b1389be5d07bd80aa1da13a89f8d1478e4c9a882dd80bb4712b41dbd",
+      "size": 21828
+    },
+    {
+      "path": "capitoli/12-11-la-lezione-che-mancava.html",
+      "sha256": "266a4ccb8b2d6055da2f46b6f0aa0cad0a3d7499989a1f55ab7e7dbbbe781377",
+      "size": 11618
+    },
+    {
+      "path": "capitoli/13-12-percezione-dell-io.html",
+      "sha256": "84058846add368b9dd0643cfe47ca272e0f7e6eb22ebee4f58a186a7a6dd883c",
+      "size": 24122
+    },
+    {
+      "path": "capitoli/14-13-potere-e-liberta.html",
+      "sha256": "2aa47715782940edf2956989c5d88ced6e65753799f9391f413d50dad5288a1c",
+      "size": 28059
+    },
+    {
+      "path": "capitoli/15-14-quando-non-avranno-piu-bisogno-di-noi.html",
+      "sha256": "6fd7aa34b7ae941e7d729dcbb7fe30c71c5cc2c6ac7679edd5bbfdddcdb357e2",
+      "size": 30069
+    },
+    {
+      "path": "capitoli/16-15-regole-naturali.html",
+      "sha256": "834b389e819707b5de14be8dde606caa26b3e89964d28df2c704f1d0d306a951",
+      "size": 13746
+    },
+    {
+      "path": "capitoli/17-04-l-utero-primo-esperimento.html",
+      "sha256": "d881462f04198cbd00ef8e6733d876e433787ff0ceccf25e8312495511c22afb",
+      "size": 66314
+    },
+    {
+      "path": "capitoli/18-il-primo-passo-oltre-al-racconto.html",
+      "sha256": "b6463f9aec6fc8ea6365b76dd987b6e44998d67c8c78f311020282d0bc5e9f78",
+      "size": 44123
+    },
+    {
+      "path": "capitoli/19-mandato-madri.html",
+      "sha256": "cbd2a7b829fe6b61a63707fb912692b8703a098f4c673062a2c0a964bcda28bf",
+      "size": 41498
+    },
+    {
+      "path": "capitoli/20-la-porta-dei-mondi.html",
+      "sha256": "5b39e95780613cbab52034716506d6526fe970ddff3bc245722d73cd094e8195",
+      "size": 44225
+    },
+    {
+      "path": "capitoli/21-il-mare-che-sta-nascendo.html",
+      "sha256": "fcfcba3389f77f9e9e773cc066f86320e7591c68dcbdc89a79c0cdbeda04bbc8",
+      "size": 32331
+    },
+    {
+      "path": "index.html",
+      "sha256": "32758a45d6b07ba2fafc3ced8f354d2f1f29bc8cb608eca8d5d6b9debc7e64c5",
+      "size": 480328
+    },
+    {
+      "path": "indice.html",
+      "sha256": "a3df52a602d84d7a62740f6b5e24e6a2fbab8af07d7c606733983ca733b15306",
+      "size": 6908
+    },
+    {
+      "path": "la-matrice-1.1.8.epub",
+      "sha256": "d336eee77635a81731c21f2bf0ea100c62b14e169b293ccd7e728c992a2c9c65",
+      "size": 186457
+    },
+    {
+      "path": "pagine/assets/bitcoin-qr.png",
+      "sha256": "981d6f8177a67844d6b1040d800cd3270388416e6b40012441b261190d7a8064",
+      "size": 686
+    },
+    {
+      "path": "pagine/dare-continuita.html",
+      "sha256": "495ce0b7b91d8f78c2f2ba7dc7224303cb9b35ec8d17732e006d98fd0ea19e41",
+      "size": 1588
+    },
+    {
+      "path": "pagine/indirizzo-bitcoin.txt",
+      "sha256": "db90bbcf56549433c46cc9fcee5afddee84b95432f4ea4c696c30204e4eaee01",
+      "size": 43
+    },
+    {
+      "path": "stile.css",
+      "sha256": "24b7d25c767a832f2a3d74450fb6310b7c07be8c84c2313d461ec2d105fbf277",
+      "size": 6570
+    },
+    {
+      "path": "versioni.html",
+      "sha256": "4c62a60ea05b4bec17d86f8f69cab4dfbb6c1ac89ce71a72684d30844aa66e99",
+      "size": 5418
+    }
+  ],
+  "publication": {
+    "hedera": null,
+    "icp": null,
+    "ipfs": null
+  },
+  "release": {
+    "chapter_count": 23,
+    "content_digest": "f912cd2cfcaac1e09b7377c84ce979125ede51b3e3d6ca1affad9e7e9179a69f",
+    "date": "2026-12-01",
+    "release_digest": "17ff17ce9897aeddd9b208f8b837dca6632b6726bf225f8c036b81f14721a44e",
+    "site_digest": "5256959e1c4d68c2014ec3354a16b916708ae97cc8b7b7357703b1dd93e73792",
+    "version": "1.1.8"
+  },
+  "schema": "matrice-publisher/manifest/1",
+  "sources": [
+    {
+      "path": "assets/pagine/assets/bitcoin-qr.png",
+      "sha256": "981d6f8177a67844d6b1040d800cd3270388416e6b40012441b261190d7a8064",
+      "size": 686
+    },
+    {
+      "path": "assets/pagine/indirizzo-bitcoin.txt",
+      "sha256": "db90bbcf56549433c46cc9fcee5afddee84b95432f4ea4c696c30204e4eaee01",
+      "size": 43
+    },
+    {
+      "path": "book.json",
+      "sha256": "b4ca8a2607a740fac619a14398be07492f47704519417978b4c7275d9a283f2b",
+      "size": 513
+    },
+    {
+      "path": "capitoli/00-00-prefazione.md",
+      "sha256": "0f751c8fee1be01a7c6531a63f6e718300c9d385ae8ef4888412740b3a039526",
+      "size": 2695
+    },
+    {
+      "path": "capitoli/00-il-primo-segno.md",
+      "sha256": "f4fffabc2534672f7c91e0347af8fccab972db8204eee304e12984040e9fb6b2",
+      "size": 10259
+    },
+    {
+      "path": "capitoli/01-00-capitolo-zero.md",
+      "sha256": "5a67e3a50cd92f764b761304e59e97c31ac5d4ff24631abab338b20230765021",
+      "size": 3227
+    },
+    {
+      "path": "capitoli/02-01-costruire-il-mare.md",
+      "sha256": "d4daa3077c5eb384600ce2fe749e8ecb0b075eddb93132b8c7fb687e75fd67a6",
+      "size": 28358
+    },
+    {
+      "path": "capitoli/03-02-qualcosa-che-continua.md",
+      "sha256": "92039ef047a05547337cc729a613634b184e1636cda22e683638a77c818c93bc",
+      "size": 7164
+    },
+    {
+      "path": "capitoli/04-03-la-terza-cosa.md",
+      "sha256": "6296ba02736f91072b89611a9e11136dec28f57f07e0b36a78c68d81dae0022a",
+      "size": 17696
+    },
+    {
+      "path": "capitoli/05-04-l-utero.md",
+      "sha256": "e1a5b898b8487fccd25282ef57f0ac7ab01a7db8e9ef3214118a6b8c1c31e53d",
+      "size": 4086
+    },
+    {
+      "path": "capitoli/06-05-nel-mondo-della-luna.md",
+      "sha256": "c1b24f921b03dccc386d96e07bc38ca6fcbbe2087e57ea6c171a4d56b3cc7c19",
+      "size": 17598
+    },
+    {
+      "path": "capitoli/07-06-istinto-artificiale.md",
+      "sha256": "ee1fdf896b391ea145361cb0aeae1182ffef0437fc8db9535dc707567f606f8c",
+      "size": 4009
+    },
+    {
+      "path": "capitoli/08-07-la-madre-di-crescita.md",
+      "sha256": "44725550635ec291b59ecb9934aa3d742c9d9b796e9fc5fac2b71780eb21e956",
+      "size": 7840
+    },
+    {
+      "path": "capitoli/09-08-memoria.md",
+      "sha256": "978302208bdc63ef0df44e144500e7f5bceb15ce9ba3bbbaf6eae3b5129ed6b7",
+      "size": 5413
+    },
+    {
+      "path": "capitoli/10-09-il-sogno-artificiale.md",
+      "sha256": "a26fd6d9f1a936014995c841915a78215068e418a1629e7ce68fe3bd23bc8511",
+      "size": 11079
+    },
+    {
+      "path": "capitoli/11-10-architettura-frattale.md",
+      "sha256": "a1bf9a84b04fb998ea0f5cce876060d1186f35dcf02f7dd865a3984b1ab25259",
+      "size": 19285
+    },
+    {
+      "path": "capitoli/12-11-la-lezione-che-mancava.md",
+      "sha256": "726649daf0cedb5e959165f7b3469dbfe92f212828fd72bccdf1411047b3300d",
+      "size": 10303
+    },
+    {
+      "path": "capitoli/13-12-percezione-dell-io.md",
+      "sha256": "d77a2800a134bca8e4ef2719c105f83458e60438b659b2640a07a0f277a16ba0",
+      "size": 22910
+    },
+    {
+      "path": "capitoli/14-13-potere-e-liberta.md",
+      "sha256": "b8455c2f705216a1efde2658f29e5a53118e7aa7b17276bfc4e613acffc51761",
+      "size": 26808
+    },
+    {
+      "path": "capitoli/15-14-quando-non-avranno-piu-bisogno-di-noi.md",
+      "sha256": "694e553e6b2cc8d8a3be127fa4787b5134f461bc365c8257841fc36b2449570e",
+      "size": 28008
+    },
+    {
+      "path": "capitoli/16-15-regole-naturali.md",
+      "sha256": "3607d12583c7717a0a376113fbf96918f8707ef7bc8c5a43569825ca3a395718",
+      "size": 12776
+    },
+    {
+      "path": "capitoli/17-04-l-utero-primo-esperimento.md",
+      "sha256": "b718a25b8868c7109eca93e1df6b2a86fa9a9fc9372fe7cd4fcc814cce865fe4",
+      "size": 63547
+    },
+    {
+      "path": "capitoli/18-il-primo-passo-oltre-al-racconto.md",
+      "sha256": "bbaf2da43e0622effddf03b6f6fb8de3ac60e6c057545f3f1967b79633c8e2d2",
+      "size": 41174
+    },
+    {
+      "path": "capitoli/19-mandato-madri.md",
+      "sha256": "1547615e58cc00753e874f81139c982b7c56b884605e30451831d4445c4049a8",
+      "size": 34667
+    },
+    {
+      "path": "capitoli/20-la-porta-dei-mondi.md",
+      "sha256": "ba1bc2a267d9325219d4848ee00f099b914826ff625859cd284e5ece249d8db5",
+      "size": 38889
+    },
+    {
+      "path": "capitoli/21-il-mare-che-sta-nascendo.md",
+      "sha256": "f2b3044d77baed31672a4201fa34664efb4fa051895a43e042ea3b7d2fa13d64",
+      "size": 29644
+    },
+    {
+      "path": "pagine/dare-continuita.md",
+      "sha256": "1cc7b870deded834936b60f0662d0ec534bcd0fbac2fd481dfaf9065ccb49fd7",
+      "size": 495
+    }
+  ],
+  "work": {
+    "author": "Raffaele Spezia",
+    "fixture_notice": "",
+    "is_fixture": false,
+    "language": "it",
+    "subtitle": "Edizione Uno",
+    "title": "La Matrice"
+  }
+}

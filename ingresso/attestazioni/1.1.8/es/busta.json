@@ -1,0 +1,17 @@
+{
+  "attestato_il": "2026-12-01T12:30:12+00:00",
+  "capitoli": 23,
+  "cid": "bafybeicgba3eehmeul5fblwbn3s6zvhocsa7fwxca7oa7szd7gvhxh7kc4",
+  "content_digest": "25f6587fd5a9e2180d3a59c97ec66fd6ac178663ba5078915d4ace67a2d02d97",
+  "data": "2026-12-01",
+  "epub_sha256": "f55c923809c17a8306ec10640a3e9c178297d961fac015e95211f67b2dd779a9",
+  "lingua": "es",
+  "manifest_digest": "41a67c6193dbe08d20939b5fe9ee2e8bccea709b6e735861973176be0dceec45",
+  "opera": "La Matriz",
+  "qr_sha256": "981d6f8177a67844d6b1040d800cd3270388416e6b40012441b261190d7a8064",
+  "release_digest": "00e78a6b919c29078f17a59a611e66a571fc03cc0a59a55ae91d2450413df07e",
+  "schema": "matrice-publisher/notarizzazione/1",
+  "site_digest": "15961792a2dbff0098fb13c6e637f6b5861588d443bf3fd3b0949b8f1416f410",
+  "tipo": "release",
+  "versione": "1.1.8"
+}

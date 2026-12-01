@@ -1,0 +1,11 @@
+{
+  "cid": "bafybeifjh2is5vzxmuxb7imxp3uq4ihcdnckxxcrnjczol5u4ymscaebja",
+  "consensus_timestamp": "1796128195.816651892",
+  "epub": "la-matrice-1.1.8.epub",
+  "epub_sha256": "d336eee77635a81731c21f2bf0ea100c62b14e169b293ccd7e728c992a2c9c65",
+  "lingua": "it",
+  "mirror": "https://mainnet-public.mirrornode.hedera.com/api/v1/topics/0.0.10926025/messages/26",
+  "sequence_number": 26,
+  "topic_id": "0.0.10926025",
+  "versione": "1.1.8"
+}

@@ -1,0 +1,14 @@
+{
+  "consensus_timestamp": "1796128195.816651892",
+  "costo_hbar": null,
+  "payload_sha256": "6465f1facd1105cb3c41a6a1513d8cedd1d882cfa4d4604e6516ba88d908b068",
+  "registrata_il": "2026-12-01T12:29:57+00:00",
+  "rete": "mainnet",
+  "sequence_number": 26,
+  "topic_id": "0.0.10926025",
+  "transaction_id": "0.0.10926024@1796128188.151469469",
+  "verifica": {
+    "hashscan": "https://hashscan.io/mainnet/topic/0.0.10926025",
+    "mirror": "https://mainnet-public.mirrornode.hedera.com/api/v1/topics/0.0.10926025/messages/26"
+  }
+}
