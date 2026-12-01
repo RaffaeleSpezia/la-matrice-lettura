@@ -298,5 +298,14 @@
       "version": "1.1"
     }
   ],
+  "preview": {
+    "package_digest": "490eff16b4090cbd873af5c07722415520e828f15fe79c8ddb7cd0e059a624fa",
+    "pages": {
+      "en": "https://raffaelespezia.github.io/la-matrice-lettura/en/",
+      "es": "https://raffaelespezia.github.io/la-matrice-lettura/es/",
+      "it": "https://raffaelespezia.github.io/la-matrice-lettura/"
+    },
+    "version": "1.1.8"
+  },
   "updated": "2026-11-26"
 }

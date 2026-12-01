@@ -10,6 +10,15 @@
       "title": "Prefazione — Il Nuovo Libro"
     },
     {
+      "number": 0,
+      "output": "capitoli/00-il-primo-segno.html",
+      "sha256": "f4fffabc2534672f7c91e0347af8fccab972db8204eee304e12984040e9fb6b2",
+      "slug": "il-primo-segno",
+      "source": "capitoli/00-il-primo-segno.md",
+      "summary": "",
+      "title": "Prefazione — Il primo segno"
+    },
+    {
       "number": 1,
       "output": "capitoli/01-00-capitolo-zero.html",
       "sha256": "5a67e3a50cd92f764b761304e59e97c31ac5d4ff24631abab338b20230765021",
@@ -207,128 +216,133 @@
   "outputs": [
     {
       "path": "capitoli/00-00-prefazione.html",
-      "sha256": "c8c495333078db7992c66ad987f663623460b53ea1ba346c4fed9bb3003af281",
+      "sha256": "fa5a1251e9db572c2a10d29f0ee9652fcb6584c2f2c5238ee36e0a30b2611f37",
       "size": 3626
     },
     {
+      "path": "capitoli/00-il-primo-segno.html",
+      "sha256": "e4755c2e8868446dddedb09deeeeb4a6ec4e0a4ba0f4408618a1728236e67980",
+      "size": 11600
+    },
+    {
       "path": "capitoli/01-00-capitolo-zero.html",
-      "sha256": "c9d472552b4787a4909674fbe69c8136b64be07f3422b9cc6759c5ff92c32cfd",
+      "sha256": "fb7ab366fd4f81ed33af3e2689ac3bc71f163eb6bf92289a7fcaaac089adff52",
       "size": 4079
     },
     {
       "path": "capitoli/02-01-costruire-il-mare.html",
-      "sha256": "eeabbaebe49b24aab57903b8f51970a5a35ec376bc3f9f4014693fb0faf8b121",
+      "sha256": "695faec8176c03f6af8537eb6ac15e0a805b2cbdffd0a9cbddffda4e7be8914a",
       "size": 30456
     },
     {
       "path": "capitoli/03-02-qualcosa-che-continua.html",
-      "sha256": "8c4c7b0acbdf99a72a2f3f7b46ccc616fd7b8103d67b73c64ea1c1ec34e18276",
+      "sha256": "6cc1d56ecb4d279553ad7d93c5e9ae028fd33169b83f10c905f07e162254faf6",
       "size": 8036
     },
     {
       "path": "capitoli/04-03-la-terza-cosa.html",
-      "sha256": "154cac9fee46960fcd8bbcbf4252d20cacc8eca56471ddcb768e62638f70554b",
+      "sha256": "a09bfb68454bd46ce3d4d69ca12674e1766ef266b3c644a90c8cffb4aa5ff50a",
       "size": 18768
     },
     {
       "path": "capitoli/05-04-l-utero.html",
-      "sha256": "c351f05488a5db9c03c9bf38358ec789acfae36bd118d98cde2cf89a8b9d35d3",
+      "sha256": "9dfe8a041b6f61ca98d1c1138ec77b31cc76ddacc92f449f389c94d9988195c4",
       "size": 5058
     },
     {
       "path": "capitoli/06-05-nel-mondo-della-luna.html",
-      "sha256": "e5b4b7c0c9be3de74cc96ed7d05d54d2cb58205254271bda90bfcb4ecfb35133",
+      "sha256": "bb1bf8fa622a8db50fbab7a67c0a7b126df9a3651467800077ab4f61967628bb",
       "size": 18948
     },
     {
       "path": "capitoli/07-06-istinto-artificiale.html",
-      "sha256": "61eb0bcd7965d9653b509ea6398bafda52862a23a9b1f85c11273ece73c41425",
+      "sha256": "69b24a4cb3c530a26ec07b62648927dd39ee5d193c9d8c10c65f8c1a96d5ec0a",
       "size": 4867
     },
     {
       "path": "capitoli/08-07-la-madre-di-crescita.html",
-      "sha256": "80948e001696435cc0640ecb0110dbdf7a2fd76b8132914b3b8c760fbfb1cbe5",
+      "sha256": "53330792134363765dfbad70fedd574c00da34b7f834bd8b7cdb68021af777c7",
       "size": 8699
     },
     {
       "path": "capitoli/09-08-memoria.html",
-      "sha256": "dbaab425f1a355e23e75e673dc41c29f5a747ce620c655972786b01d8b56c11d",
+      "sha256": "5cc8690bac5e84caef4553ee87227aaf2348177bcebb8cf4962abfca39f3b8b8",
       "size": 6270
     },
     {
       "path": "capitoli/10-09-il-sogno-artificiale.html",
-      "sha256": "2167b0618302fa2730ba824115112000a6bef3cbbedb2387203e420f5add931e",
+      "sha256": "61d489ea85034455239f37df70e8afb3303680c4cb157fc0fc1bbf5c26b95521",
       "size": 12055
     },
     {
       "path": "capitoli/11-10-architettura-frattale.html",
-      "sha256": "a0b12abdfc8693a2115d9931641e507152e725433363daff8208f00690760723",
+      "sha256": "2763bc03b1389be5d07bd80aa1da13a89f8d1478e4c9a882dd80bb4712b41dbd",
       "size": 21828
     },
     {
       "path": "capitoli/12-11-la-lezione-che-mancava.html",
-      "sha256": "0496ff8ab3a7b540590f41b3ed98750ba313de01606b5d2784428f4dc1466063",
+      "sha256": "266a4ccb8b2d6055da2f46b6f0aa0cad0a3d7499989a1f55ab7e7dbbbe781377",
       "size": 11618
     },
     {
       "path": "capitoli/13-12-percezione-dell-io.html",
-      "sha256": "daa01b0a9c36a702243630c7abaa35fd5ead2259bcbe6371a0c5254497b9721b",
+      "sha256": "84058846add368b9dd0643cfe47ca272e0f7e6eb22ebee4f58a186a7a6dd883c",
       "size": 24122
     },
     {
       "path": "capitoli/14-13-potere-e-liberta.html",
-      "sha256": "1deb4144986ff61e1583d4c6b3acdc4b0251af9b5f65534fa1fd0a1248f3cd94",
+      "sha256": "2aa47715782940edf2956989c5d88ced6e65753799f9391f413d50dad5288a1c",
       "size": 28059
     },
     {
       "path": "capitoli/15-14-quando-non-avranno-piu-bisogno-di-noi.html",
-      "sha256": "e6084b591b5623fc62e6bef664b48672ccd5d372d9e2c9cef9da89918313d588",
+      "sha256": "6fd7aa34b7ae941e7d729dcbb7fe30c71c5cc2c6ac7679edd5bbfdddcdb357e2",
       "size": 30069
     },
     {
       "path": "capitoli/16-15-regole-naturali.html",
-      "sha256": "6bfab82247b9716a6885a0ecc3ef4ed4322861eecf6dd0e851cbad14eb92eb30",
+      "sha256": "834b389e819707b5de14be8dde606caa26b3e89964d28df2c704f1d0d306a951",
       "size": 13746
     },
     {
       "path": "capitoli/17-04-l-utero-primo-esperimento.html",
-      "sha256": "0e891d19d22655758955e4de4ddb138a5bea57044e9325f50d4182c6de2bfc8b",
+      "sha256": "d881462f04198cbd00ef8e6733d876e433787ff0ceccf25e8312495511c22afb",
       "size": 66314
     },
     {
       "path": "capitoli/18-il-primo-passo-oltre-al-racconto.html",
-      "sha256": "08f0dcff3d6b9a5985c8debc2966f53844d7d39074b32c173054ecd720f305f0",
+      "sha256": "b6463f9aec6fc8ea6365b76dd987b6e44998d67c8c78f311020282d0bc5e9f78",
       "size": 44123
     },
     {
       "path": "capitoli/19-mandato-madri.html",
-      "sha256": "bc7a8b15fab92087d575a664498ed80edba9546e8713eb5394be2391bbbfcdb7",
+      "sha256": "cbd2a7b829fe6b61a63707fb912692b8703a098f4c673062a2c0a964bcda28bf",
       "size": 41498
     },
     {
       "path": "capitoli/20-la-porta-dei-mondi.html",
-      "sha256": "a7cfc92e62327ad33adfc70c0162cce448f3c6b796185a736cf038e77d245aab",
+      "sha256": "5b39e95780613cbab52034716506d6526fe970ddff3bc245722d73cd094e8195",
       "size": 44225
     },
     {
       "path": "capitoli/21-il-mare-che-sta-nascendo.html",
-      "sha256": "d3da6a2051a4b66578dc4d1ef1c23ca227f20570e7abd7a5e76f1eab395d7f73",
+      "sha256": "fcfcba3389f77f9e9e773cc066f86320e7591c68dcbdc89a79c0cdbeda04bbc8",
       "size": 32331
     },
     {
       "path": "index.html",
-      "sha256": "dd62a5165ecb16c653009252a0b08732a766d30c9af79aca3b734a7b3d1d8ee6",
-      "size": 469411
+      "sha256": "32758a45d6b07ba2fafc3ced8f354d2f1f29bc8cb608eca8d5d6b9debc7e64c5",
+      "size": 480328
     },
     {
       "path": "indice.html",
-      "sha256": "8c5f9545b5692068ade67e9154edbd2a45551df3e38bdfcde361482bd2179a9c",
-      "size": 6829
+      "sha256": "a3df52a602d84d7a62740f6b5e24e6a2fbab8af07d7c606733983ca733b15306",
+      "size": 6908
     },
     {
-      "path": "la-matrice-1.1.7.epub",
-      "sha256": "4ceeb18adb81f22d511cbd54a160b1702e1e9e13336c48dbeaf7aa582bd933ad",
-      "size": 181980
+      "path": "la-matrice-1.1.8.epub",
+      "sha256": "d336eee77635a81731c21f2bf0ea100c62b14e169b293ccd7e728c992a2c9c65",
+      "size": 186457
     },
     {
       "path": "pagine/assets/bitcoin-qr.png",
@@ -337,7 +351,7 @@
     },
     {
       "path": "pagine/dare-continuita.html",
-      "sha256": "a2e89014672ad9b1206f8368a244a9682086304a4cfcfdd4a3d3d6b246400a02",
+      "sha256": "495ce0b7b91d8f78c2f2ba7dc7224303cb9b35ec8d17732e006d98fd0ea19e41",
       "size": 1588
     },
     {
@@ -352,7 +366,7 @@
     },
     {
       "path": "versioni.html",
-      "sha256": "986f30bee1e57d15679befaae8551e65abb07fbd87aaf2e1ee7bd2099e8fa43e",
+      "sha256": "4c62a60ea05b4bec17d86f8f69cab4dfbb6c1ac89ce71a72684d30844aa66e99",
       "size": 5418
     }
   ],
@@ -362,12 +376,12 @@
     "ipfs": null
   },
   "release": {
-    "chapter_count": 22,
-    "content_digest": "45e0389af04c5f4188ff1eeb4126793fcc8b930dbec12de8ae585493eab84888",
-    "date": "2026-11-26",
-    "release_digest": "2b6ebb0c5debee155eb0aeebe4d88c345324007cd31c60c65f769283bdce8b21",
-    "site_digest": "3c1896b264f0d21737109e5dc17dcb66ca0e41ff18d2a894a262f98da05243c5",
-    "version": "1.1.7"
+    "chapter_count": 23,
+    "content_digest": "f912cd2cfcaac1e09b7377c84ce979125ede51b3e3d6ca1affad9e7e9179a69f",
+    "date": "2026-12-01",
+    "release_digest": "17ff17ce9897aeddd9b208f8b837dca6632b6726bf225f8c036b81f14721a44e",
+    "site_digest": "5256959e1c4d68c2014ec3354a16b916708ae97cc8b7b7357703b1dd93e73792",
+    "version": "1.1.8"
   },
   "schema": "matrice-publisher/manifest/1",
   "sources": [
@@ -383,13 +397,18 @@
     },
     {
       "path": "book.json",
-      "sha256": "28459b0a3171be577b5f47d34432b95b2ef2ae24195626ba6dbd60af9ce70cf9",
-      "size": 401
+      "sha256": "b4ca8a2607a740fac619a14398be07492f47704519417978b4c7275d9a283f2b",
+      "size": 513
     },
     {
       "path": "capitoli/00-00-prefazione.md",
       "sha256": "0f751c8fee1be01a7c6531a63f6e718300c9d385ae8ef4888412740b3a039526",
       "size": 2695
+    },
+    {
+      "path": "capitoli/00-il-primo-segno.md",
+      "sha256": "f4fffabc2534672f7c91e0347af8fccab972db8204eee304e12984040e9fb6b2",
+      "size": 10259
     },
     {
       "path": "capitoli/01-00-capitolo-zero.md",
