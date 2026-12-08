@@ -1,0 +1,7 @@
+User-agent: *
+Allow: /
+Disallow: /versioni/
+Disallow: /en/versioni/
+Disallow: /es/versioni/
+
+Sitemap: https://raffaelespezia.github.io/la-matrice-lettura/sitemap.xml
