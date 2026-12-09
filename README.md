@@ -89,7 +89,54 @@ descarga del EPUB. Los enlaces están en la tabla de arriba.
 
 ---
 
+## Leggerlo fuori da GitHub — la copia IPFS
+
+Il libro è pubblicato anche su **IPFS**, e non con un indirizzo che cambia a ogni
+edizione: questi tre sono indirizzi **IPNS**, cioè puntatori stabili che vengono
+fatti avanzare a ogni pubblicazione. **Il link resta lo stesso, il contenuto è
+sempre l'ultima edizione.**
+
+| | Indirizzo stabile |
+|---|---|
+| 🇮🇹 Italiano | [https://ipfs.filebase.io/ipns/k51qzi5uqu5dkwvlqxci4zysjunyy625ka2sj98ton11p0nwswaw43e8x5e4ww/](https://ipfs.filebase.io/ipns/k51qzi5uqu5dkwvlqxci4zysjunyy625ka2sj98ton11p0nwswaw43e8x5e4ww/) |
+| 🇬🇧 English | [https://ipfs.filebase.io/ipns/k51qzi5uqu5djwm48kh1f5an2vnreqb4w2it0tr3o3749rrluy4n0twpnxpt6t/](https://ipfs.filebase.io/ipns/k51qzi5uqu5djwm48kh1f5an2vnreqb4w2it0tr3o3749rrluy4n0twpnxpt6t/) |
+| 🇪🇸 Español | [https://ipfs.filebase.io/ipns/k51qzi5uqu5dkmpm88ak6sm6ipeh3gkqje8r4njo95jqan0mmxb8e0mueghqpg/](https://ipfs.filebase.io/ipns/k51qzi5uqu5dkmpm88ak6sm6ipeh3gkqje8r4njo95jqan0mmxb8e0mueghqpg/) |
+
+Qui sopra il gateway è `ipfs.filebase.io`, ma l'indirizzo IPNS non dipende da
+quel gateway: la stessa chiave si apre con qualunque altro, o con un nodo IPFS
+proprio — `ipfs://` seguito dalla chiave in un browser che lo supporta.
+
+Ogni edizione ha inoltre un suo **CID immutabile** e un'attestazione pubblica su
+Hedera: servono a verificare che la copia che si ha in mano sia esattamente
+quella pubblicata. Sono raccolti nella
+[pagina di verifica](https://raffaelespezia.github.io/la-matrice-lettura/ingresso/).
+
+## Licenza
+
+Il testo del libro — in tutte e tre le edizioni linguistiche — è distribuito con
+
+[**Creative Commons Attribuzione – Non commerciale – Non opere derivate 4.0
+Internazionale** (CC BY-NC-ND 4.0)](https://creativecommons.org/licenses/by-nc-nd/4.0/deed.it)
+
+In pratica, e senza chiedere permesso:
+
+| | |
+|---|---|
+| ✅ **Puoi** | leggerlo, scaricarlo, conservarlo, stamparlo per te |
+| ✅ **Puoi** | condividerlo e ridistribuirlo intero, in qualsiasi formato |
+| ✍️ **Devi** | citare l'autore, indicare la licenza e segnalare se hai cambiato qualcosa |
+| 🚫 **Non puoi** | usarlo a scopo commerciale |
+| 🚫 **Non puoi** | distribuire versioni modificate, rimaneggiate o tradotte |
+
+Il testo legale completo è in [LICENSE](LICENSE).
+Per usi che la licenza non copre — una traduzione, un adattamento, una stampa da
+vendere — si può sempre chiedere all'autore.
+
+> Nota: le **traduzioni sono opere derivate**, quindi la clausola *Non opere
+> derivate* le esclude. Le edizioni inglese e spagnola qui presenti sono
+> dell'autore, e restano sotto la stessa licenza.
+
 <p align="center"><sub>
-  © Raffaele Spezia. Tutti i diritti riservati salvo dove diversamente indicato.<br>
-  La lettura e il download per uso personale sono liberi.
+  Testo © 2026 Raffaele Spezia · CC BY-NC-ND 4.0<br>
+  La lettura e il download restano liberi e gratuiti.
 </sub></p>
